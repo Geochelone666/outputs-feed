@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18T04:03:30Z",
+  "updated_utc": "2026-12-18T04:13:29Z",
   "vms": [
     {
       "name": "atlas",
@@ -22,7 +22,7 @@
     {
       "name": "watcher",
       "reachable": true,
-      "load1": 0.11,
+      "load1": 0.0,
       "mem": "729/964"
     }
   ],
