@@ -1,29 +1,29 @@
 {
-  "updated_utc": "2026-12-29T23:43:29Z",
+  "updated_utc": "2026-12-29T23:53:31Z",
   "vms": [
     {
       "name": "atlas",
       "reachable": true,
       "load1": 0.09,
-      "mem": "2386/11925"
+      "mem": "2404/11925"
     },
     {
       "name": "butler",
       "reachable": true,
-      "load1": 0.02,
-      "mem": "322/952"
+      "load1": 0.27,
+      "mem": "324/952"
     },
     {
       "name": "gatekeeper",
       "reachable": true,
-      "load1": 0.0,
+      "load1": 0.02,
       "mem": "360/952"
     },
     {
       "name": "watcher",
       "reachable": true,
-      "load1": 0.17,
-      "mem": "711/964"
+      "load1": 0.18,
+      "mem": "709/964"
     }
   ],
   "cron_count": 46,
